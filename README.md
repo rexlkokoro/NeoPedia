@@ -4,7 +4,7 @@
 - Set up a **Python virtual environment (venv)** to keep dependencies clean.  
 - Installed and patched **WikiExtractor** (Apertium version) to work with Python 3.13.  
 - Downloaded the latest **Simple English Wikipedia dump** from [Wikimedia Dumps](https://dumps.wikimedia.org/simplewiki/).  
-- Successfully **extracted raw Wikipedia text** into `wiki.txt`. 🎉  
+- Successfully **extracted raw Wikipedia text** into `wiki.txt`.   
 
 Now we have a local copy of Wikipedia articles in plain text, ready for further processing.
 
