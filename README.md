@@ -1,4 +1,5 @@
-#  SimpleWiki Extractor Project
+#  Project Neopedia
+
 
 ##  What We’ve Achieved So Far
 - Set up a **Python virtual environment (venv)** to keep dependencies clean.  
